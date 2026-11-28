@@ -1,4 +1,5 @@
 ---
+description: "Subcomisiones de trabajo de Arqua: Patrimonio arqueológico, Comunicación, Género y Organización del Congreso Nacional de Arqueología Uruguaya."
 title: Subcomisiones de trabajo
 antetitulo: Institucional
 ---

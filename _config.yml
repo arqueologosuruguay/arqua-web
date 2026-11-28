@@ -2,7 +2,9 @@
 title: "Arqua"
 nombre: "Asociación de Arqueología del Uruguay"
 nombre_registrado: "Arqueólogos de Uruguay Asociados"
-description: "Asociación que nuclea a profesionales de la arqueología en Uruguay."
+description: "Arqua, la Asociación de Arqueología del Uruguay, reúne a profesionales de la arqueología del país. Novedades, posicionamientos, actividades y cómo asociarse."
+# Imagen que se muestra al compartir el sitio en redes (si la página no tiene una propia)
+imagen_social: /assets/img/portada-excavacion-anillo.jpg
 lang: es
 
 # El sitio se publica en el dominio propio arqua.com.uy (ver el archivo CNAME).
@@ -39,3 +41,4 @@ exclude:
   - .pages.yml
   - Gemfile
   - Gemfile.lock
+  - nueva-pagina-facebook.png
