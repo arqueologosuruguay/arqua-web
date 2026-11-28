@@ -1,4 +1,5 @@
 ---
+description: "Cómo asociarse a Arqua: categorías de socias y socios según el Estatuto, pasos para presentar la solicitud de ingreso y contacto con tesorería."
 title: Asociate
 bajada: Si trabajás o estudiás arqueología en Uruguay, sumate a Arqua. Participar te da voz en la asociación, acceso a sus actividades y la posibilidad de integrar sus subcomisiones.
 ---

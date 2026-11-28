@@ -1,4 +1,5 @@
 ---
+description: "Historia y fines de Arqua, asociación civil fundada en 2015 que nuclea a profesionales de la arqueología en Uruguay y defiende el patrimonio arqueológico."
 title: Historia y fines
 antetitulo: Institucional
 ---
