@@ -9,4 +9,5 @@ layout: base
   <div class="texto">
   {{ content }}
   </div>
+  {% if page.boton_enlace %}<p><a class="boton boton--oscuro" href="{{ page.boton_enlace | relative_url }}">{{ page.boton_texto | default: 'Ver más' }}</a></p>{% endif %}
 </article>
