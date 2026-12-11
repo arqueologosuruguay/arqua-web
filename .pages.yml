@@ -28,6 +28,8 @@ content:
       - { name: imagen_texto, label: "Descripción de la imagen (para personas que no ven)", type: string }
       - { name: resumen, label: "Resumen (una o dos frases)", type: text }
       - { name: body, label: Texto, type: rich-text }
+      - { name: boton_texto, label: "Texto del botón al final (opcional, por ejemplo «Accedé a la declaratoria completa»)", type: string }
+      - { name: boton_enlace, label: "Enlace del botón (opcional; para una página del sitio, por ejemplo /posicionamientos/nombre-de-la-pagina/)", type: string }
 
   - name: declaraciones
     label: Declaraciones
