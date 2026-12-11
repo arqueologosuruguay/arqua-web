@@ -1,12 +1,16 @@
 ---
-title: "Asamblea Anual en la FHCE"
+title: Asamblea Anual en la FHCE
 date: 2026-08-28
 tipo: Asamblea
-imagen: /assets/img/novedades/asamblea-2026.jpg
-imagen_texto: "Integrantes de Arqua en la Asamblea Anual 2026"
-resumen: "Nos reunimos en la FHCE, en forma presencial y por Zoom, para repasar el año y pensar las prioridades del próximo período."
----
+imagen: /assets/img/subidas/asamblea-2026.jpg
+imagen_completa: false
+imagen_texto: Integrantes de Arqua en la Asamblea Anual 2026
+resumen: >-
+  Nos reunimos en la FHCE, en forma presencial y por Zoom, para repasar el año y
+  pensar las prioridades del próximo período.
 
+  ¡Muchas gracias a quienes participaron!
+---
 El 28 de agosto realizamos la Asamblea Anual de Arqua en la Facultad de Humanidades y Ciencias de la Educación (FHCE), en forma presencial y por Zoom.
 
 Repasamos lo realizado durante el año, con el XII Congreso Nacional de Arqueología Uruguaya como el logro principal. La evaluación general fue muy positiva.
