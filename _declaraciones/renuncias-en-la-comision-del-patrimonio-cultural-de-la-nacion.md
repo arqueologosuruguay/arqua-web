@@ -7,7 +7,6 @@ resumen: >-
   que el principal órgano nacional de gestión y protección del patrimonio
   arqueológico atraviesa hace años. Ante esta situación, Arqua exige
   responsabilidad pública y compromiso estatal.
-pdf: /assets/img/subidas/25_de_mayo_641-1.jpg
 enlace: https://www.instagram.com/p/DgdkNZvPDCJ/
 ---
 Ante la situación de la Comisión del Patrimonio Cultural de la Nación
